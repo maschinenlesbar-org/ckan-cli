@@ -715,7 +715,7 @@ MCP client sets `--base-url` in the server's arguments as easily.
 | `src/mcp/config.ts`, `run.ts`, `index.ts` | Options (`node:util` parseArgs), argv -> exit code, the bin (console into log records, SIGINT/SIGTERM, stdin's end). |
 | `src/mcp/credentials.ts`, `auth.ts` | The credentials hook (api.ts's `findCredentials`; this API needs none) and the secrets redacted from results and records (`Secrets`: a value under 16 characters only as a whole occurrence, not inside a run of letters and digits of any script; a longer one, a token, wherever it stands); the HTTP bearer token of `--auth-token-file` (read once at start: no link, owned by the server's user, mode 600, one token of at least 32 characters, a regular file opened non-blocking, so a FIFO is refused at once instead of blocking the start). |
 
-The protocol is the SDK's: `@modelcontextprotocol/server` 2.4.0, bundled with its core and zod
+The protocol is the SDK's: `@modelcontextprotocol/server` 2.5.0, bundled with its core, zod and `@opentelemetry/api` (telemetry stays off)
 (prepack). It serves the 2026-07-28 revision and the 2025 handshake (2025-11-25, 2025-06-18)
 statelessly, on stdio (`serveStdio`) and HTTP. The SDK bundles AJV 8.18 into its own code to
 validate tool arguments against the input schemas; an SBOM doesn't list that copy.
@@ -743,7 +743,7 @@ Gutachten about Radverkehr, the newest contracts, one record, CKAN's 404 and one
 search server; Berlin's Radverkehr facets and CSV datasets; Open.NRW's Radverkehr search;
 GovData's count), applying the filters the operations send; a portal without a recording answers
 count 0. The stdio tests start the built bin (30 s each). `tools/interop/` checks the built server
-against the official client 2.4.0 (stdio and HTTP; legacy, auto and pinned 2026-07-28) in
+against the official client 2.5.0 (stdio and HTTP; legacy, auto and pinned 2026-07-28) in
 ci.yml's `interop` job; it has its own lockfile and is never installed by the workspace, release
 or publish runs; the calls it makes and the mock's answers (one per path) are in
 `tools/interop/interop.json` (no call there takes `portal`: that would reach the real portals).
