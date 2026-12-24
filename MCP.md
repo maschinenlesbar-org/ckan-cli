@@ -163,7 +163,7 @@ its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/ckan-cli/blob/main/LICENSING.md)).
 Data: the terms are the portal's and, for most records, the record's own licence
 ([DATA_LICENSE.md](https://github.com/maschinenlesbar-org/ckan-cli/blob/main/DATA_LICENSE.md)).

@@ -822,7 +822,7 @@ or the `--base-url` default shown on the site is that value instead of Hamburg's
 
 ## License
 
-Dual-licensed under **[AGPL-3.0-or-later](LICENSE)** or a commercial license — see
+Licensed under **[AGPL-3.0-or-later](LICENSE)** — see
 **[LICENSING.md](LICENSING.md)**. This project does **not** accept external code
 contributions; see **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 
