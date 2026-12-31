@@ -1,0 +1,15 @@
+{
+  "repo": "ckan-cli",
+  "bin": "ckan",
+  "example": "ckan search elbe --rows 5",
+  "de": {
+    "title": "18 weitere Portale für offene Daten",
+    "by": "Länder und Städte",
+    "text": "`ckan` durchsucht Datenportale, die mit der Software CKAN laufen. 18 deutsche Portale kennt es mit Namen, jedes andere geben Sie mit `--base-url` an."
+  },
+  "en": {
+    "title": "18 more open data portals",
+    "by": "States and cities",
+    "text": "`ckan` searches data portals that run on the CKAN software. It knows 18 German portals by name; `--base-url` selects any other."
+  }
+}
